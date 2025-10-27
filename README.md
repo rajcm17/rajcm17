@@ -23,9 +23,9 @@
 
 ## 🚀 Projects
 
-### 💼 Shree Shakthi Mahila Sangha Web App
+### 💼 Multiclass Fake News Detection Using Deep learning models & XAI
 A web app to help women self-help groups manage their weekly accounts.
-- 🔧 Tech Used: HTML, CSS, JavaScript, Node.js, Express.js, MySQL
+- 🔧 Tech Used: HTML, CSS, JavaScript, React, MySQL, GBERT, XAI
 - 🤖 Used AI tools and logic-driven features
 - 👨‍💻 Role: Full-stack Developer
 
