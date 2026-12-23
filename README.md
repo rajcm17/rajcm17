@@ -48,11 +48,6 @@ A React-based app where students can access notes for programming languages and 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=rajcm17&theme=radical)
 
 ---
-## 📈 Contribution Graphs
-
-## 📈 Contribution Graph
-
-## 📈 Contribution Graph
 
 [![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rajcm17&theme=github-dark)](https://github.com/rajcm17)
 ![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rajcm17&theme=radical)
