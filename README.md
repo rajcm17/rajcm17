@@ -52,7 +52,9 @@ A React-based app where students can access notes for programming languages and 
 
 ## 📈 Contribution Graph
 
-![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graphusername=rajcm17&bg_color=0d1117&color=58a6ff&line=9e4c98&point=ffffff&area=true&hide_border=true)
+## 📈 Contribution Graph
+
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rajcm17&theme=github-dark)](https://github.com/rajcm17)
 ![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rajcm17&theme=radical)
 
 ---
