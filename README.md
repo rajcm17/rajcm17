@@ -96,16 +96,16 @@ I continuously work on improving my technical skills and building solutions to r
 ## 📫 Let's Connect!
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/basavaraj-chinnappa-menasagi-9a32a835b/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/basavaraj-chinnappa-menasagi-9a32a835b/">
+    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="50" height="50" alt="LinkedIn"/>
   </a>
-
+  &nbsp;&nbsp;
   <a href="mailto:basavaraj17official@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968534.png" width="50" height="50" alt="Gmail"/>
   </a>
-
-  <a href="https://github.com/rajcm17" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  &nbsp;&nbsp;
+  <a href="https://github.com/rajcm17">
+    <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" width="50" height="50" alt="GitHub"/>
   </a>
 </p>
 
