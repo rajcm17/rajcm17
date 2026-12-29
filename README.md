@@ -97,17 +97,23 @@ I continuously work on improving my technical skills and building solutions to r
 
 <p align="left">
   <a href="https://www.linkedin.com/in/basavaraj-chinnappa-menasagi-9a32a835b/">
-    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="50" height="50" alt="LinkedIn"/>
+    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="25" height="25" align="center"/>
+    LinkedIn
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
+
   <a href="mailto:basavaraj17official@gmail.com">
-    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968534.png" width="50" height="50" alt="Gmail"/>
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968534.png" width="25" height="25" align="center"/>
+    Gmail
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
+
   <a href="https://github.com/rajcm17">
-    <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" width="50" height="50" alt="GitHub"/>
+    <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" width="25" height="25" align="center"/>
+    GitHub
   </a>
 </p>
+
 
 ---
 
