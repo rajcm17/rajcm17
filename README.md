@@ -1,72 +1,107 @@
-# 👋 Hi there, I'm Basavaraj Chinnappa Menasagi
 
-🎓 Final Year B.E. CSE Student at VTU Mysuru  
-💡 Passionate about exploring new technologies and building real-world solutions
+# 👋 Hi, I'm Basavaraj Chinnappa Menasagi
+
+🎓 B.E. Computer Science Engineering Graduate | VTU  
+💡 Passionate about Python, Data Analytics, Artificial Intelligence and Full-Stack Development.
 
 ---
 
 ## 💻 Tech Stack
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Tabular](https://img.shields.io/badge/Tabular-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 🚀 Projects
 
-### 💼 Multiclass Fake News Detection Using Deep learning models & XAI
-A web app to help women self-help groups manage their weekly accounts.
-- 🔧 Tech Used: HTML, CSS, JavaScript, React, MySQL, GBERT, XAI
-- 🤖 Used AI tools and logic-driven features
-- 👨‍💻 Role: Full-stack Developer
+### 📰 Multiclass Fake News Detection Using Deep Learning & XAI
+
+A deep learning project that classifies news statements into six truthfulness categories using a hybrid BERT-GPT2 architecture and Explainable AI.
+
+- Technologies: Python, BERT, GPT-2, Deep Learning, XAI
+- Dataset: LIAR Dataset
+- Model: Hybrid BERT-GPT2
+- Goal: Detect misleading information and explain model predictions.
 
 ### 📚 Programming Notes App (In Progress)
-A React-based app where students can access notes for programming languages and tech stacks.
-- ⚛️ Tech Used: React, JSON data handling
-- 📌 Aiming to provide centralized and clean resource access for learners
+
+A React-based application where students can access programming notes and technical learning resources.
+
+- Technologies: React, JavaScript, JSON
+- Organized programming resources.
+- Goal: Provide centralized learning materials for students.
 
 ---
 
-## 🎯 Goals (2026)
+## 🎯 My Goals
 
-- Master Data Structures and Algorithms
-- Build and host a polished developer portfolio
-- Land a high-paying role in a product-based tech company
-
----
-
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rajcm17&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rajcm17&layout=compact&theme=radical)  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=rajcm17&theme=radical)
+- Strengthen Data Structures and Algorithms.
+- Improve Python, SQL and Data Analytics skills.
+- Build practical real-world projects.
+- Contribute to open-source projects.
+- Start my career in a technology-driven company.
 
 ---
 
-[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rajcm17&theme=github-dark)](https://github.com/rajcm17)
-![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rajcm17&theme=radical)
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=rajcm17&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=rajcm17&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+</p>
 
 ---
 
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rajcm17&theme=radical&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+## 📈 GitHub Contribution Activity
+
+<p align="center">
+  <img width="100%" src="https://github-act-graph.rodriaum.com/graph?username=rajcm17&theme=github-dark&hide_border=true&area=true" alt="GitHub Activity Graph" />
+</p>
+
+---
 
 ## 👀 Why Follow Me?
 
-My GitHub is a collection of diverse projects across tech stacks, regularly maintained, updated, and optimized.
+I enjoy exploring new technologies, developing practical projects and sharing my programming journey.
+
+I continuously work on improving my technical skills and building solutions to real-world problems.
 
 ---
 
 ## ♟️ A Bit About Me
 
-- Used to play chess — and I’m pretty good at it 🧠♟️  
-- I enjoy using tech to solve real-world problems with simplicity and creativity.
+- ♟️ Chess enthusiast.
+- 💻 Love coding and exploring new technologies.
+- 🚀 Believe in continuous learning.
+- 🧠 Interested in AI, Python and Data Analytics.
 
 ---
 
-📫 **Let’s Connect!**  
-[LinkedIn](https://www.linkedin.com/in/basavaraj-chinnappa-menasagi-9a32a835b/) | [Portfolio](#) | [Email](basavaraj17official@gmail.com)
+## 📫 Let's Connect!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/basavaraj-chinnappa-menasagi-9a32a835b/)
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:basavaraj17official@gmail.com)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajcm17)
+
+---
+
+⭐ Thanks for visiting my profile!
+
